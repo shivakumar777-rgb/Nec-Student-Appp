@@ -1,0 +1,4 @@
+com\nec\NecStudentappApplication.class
+com\nec\entity\StudentEntity.class
+com\nec\controller\StudentController.class
+com\nec\repository\StudentRepository.class

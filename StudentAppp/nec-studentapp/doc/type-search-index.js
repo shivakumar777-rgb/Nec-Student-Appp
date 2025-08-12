@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"com.nec","l":"NecStudentappApplication"},{"p":"com.nec.controller","l":"StudentController"},{"p":"com.nec.entity","l":"StudentEntity"},{"p":"com.nec.repository","l":"StudentRepository"}];updateSearchResults();
